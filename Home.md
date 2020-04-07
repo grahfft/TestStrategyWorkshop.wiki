@@ -18,6 +18,7 @@ V - Model
  - Agile
 
 TDD within the V - Model
+ - design by contract
  - What can we remove
  - How to apply it on our teams
 
